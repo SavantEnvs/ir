@@ -1,0 +1,7 @@
+func main(): int32_t
+{
+	uint8_t c = -inf;
+	int32_t r = 0;
+	l_1 = START(l_2);
+	l_2 = RETURN(l_1, r);
+}

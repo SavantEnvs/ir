@@ -1,0 +1,9 @@
+{
+	uint8_t c_1 = 3;
+	uint8_t c_2 = 248;
+	l_1 = START(l_5);
+	uint8_t d_2 = PARAM(l_1, "x", 1);
+	uint8_t d_3 = AND(d_2, c_2);
+	uint8_t d_4 = SHR(d_3, c_1);
+	l_5 = RETURN(l_1, d_4);
+}

@@ -1,0 +1,12 @@
+func f(uintptr_t, uintptr_t): int32_t
+{
+	uintptr_t c_1 = 8;
+	int32_t c_2 = 1;
+	l_1 = START(l_4);
+	uintptr_t p = PARAM(l_1, "p", 1);
+	uintptr_t q = PARAM(l_1, "q", 2);
+	l_2 = STORE_v(l_1, a, c_2);
+	l_3 = STORE(l_2, q, c_2);
+	uintptr_t a = ADD(p, c_1);
+	l_4 = RETURN(l_3, c_2);
+}

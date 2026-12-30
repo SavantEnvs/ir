@@ -1,0 +1,7 @@
+{
+	uintptr_t exit = 0xbaddad;
+	l_1 = START(l_4);
+	int32_t cond = PARAM(l_1, "cond", 1);
+	l_2 = GUARD(l_1, cond, exit);
+	l_4 = RETURN(l_2);
+}

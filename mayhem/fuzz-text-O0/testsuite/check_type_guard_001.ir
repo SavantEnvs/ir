@@ -1,0 +1,7 @@
+{
+	uintptr_t c_1 = 0x1000;
+	l_1 = START(l_4);
+	float f_2 = PARAM(l_1, "a", 1);
+	l_3 = GUARD_NOT(l_1, f_2, c_1);
+	l_4 = RETURN(l_3);
+}

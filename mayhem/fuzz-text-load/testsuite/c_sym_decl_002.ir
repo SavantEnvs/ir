@@ -1,0 +1,6 @@
+extern var @ext;
+var @tbl[3] = {
+	uint8_t 1,
+	uint16_t 0xffff,
+};
+var @bss[8];

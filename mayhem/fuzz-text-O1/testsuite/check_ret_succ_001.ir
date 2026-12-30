@@ -1,0 +1,5 @@
+{
+	l_1 = START(l_3);
+	l_2 = RETURN(l_1);
+	l_3 = RETURN(l_2);
+}

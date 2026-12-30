@@ -1,0 +1,9 @@
+{
+	int32_t c_1 = 16;
+	double c_2 = 0.5;
+	int32_t c_3 = 42;
+	uintptr_t c_4 = func foo(int32_t, double, ...): int32_t;
+	l_1 = START(l_3);
+	int32_t d_2, l_2 = CALL/3(l_1, c_4, c_1, c_2, c_3);
+	l_3 = RETURN(l_2, d_2);
+}

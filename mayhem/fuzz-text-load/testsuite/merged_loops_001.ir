@@ -1,0 +1,21 @@
+{
+	uintptr_t c_1 = 0;
+	bool c_2 = 0;
+	bool c_3 = 1;
+	uintptr_t c_4 = func printf(uintptr_t, ...): int32_t;
+	uintptr_t c_5 = "\n";
+	l_1 = START(l_9);
+	int32_t d_2 = PARAM(l_1, "p", 1);
+	l_3 = END(l_1);
+	l_4 = LOOP_BEGIN(l_3, l_11);
+	f_1 = CALL/1(l_4, c_4, c_5);
+	l_5 = END(f_1);
+	l_6 = LOOP_BEGIN(l_5, l_13);
+	l_7 = IF(l_6, d_2);
+	l_8 = IF_TRUE(l_7);
+	l_9 = RETURN(l_8, null);
+	l_10 = IF_FALSE(l_7);
+	l_11 = LOOP_END(l_10);
+	l_12 = ENTRY(l_11, 1);
+	l_13 = LOOP_END(l_12);
+}

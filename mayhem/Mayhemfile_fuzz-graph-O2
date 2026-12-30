@@ -1,0 +1,9 @@
+project: savantenvs/ir
+target: fuzz-graph-O2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-graph-O2/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-graph-O2
+    libfuzzer: true
+    timeout: 30

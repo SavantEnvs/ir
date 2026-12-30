@@ -1,0 +1,9 @@
+func test(int32_t, uintptr_t): int64_t
+{
+	int64_t ret = 1;
+	l_1 = START(l_4);
+	int32_t cond = PARAM(l_1, "cond", 1);
+	uintptr_t exit = PARAM(l_1, "exit", 2);
+	l_2 = GUARD_NOT(l_1, cond, exit);
+	l_4 = RETURN(l_2, ret);
+}

@@ -1,0 +1,13 @@
+{
+	uint64_t c_42 = 42;
+	l_1 = START(l_ret);
+	uintptr_t src = PARAM(l_1, "src", 1);
+	uintptr_t dst = PARAM(l_1, "dst", 2);
+	uint64_t v = VAR(l_1, "v");
+	uint64_t copy = COPY(later);
+	uint64_t value, l_load = LOAD(l_1, src);
+	l_store = VSTORE(l_load, v, value);
+	l_overwrite = VSTORE(l_store, v, copy);
+	uint64_t later = COPY(c_42);
+	l_ret = RETURN(l_overwrite);
+}
